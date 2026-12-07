@@ -13,7 +13,7 @@
   "order": 14,
   "versions": [
     {
-      "version": "1.3.1",
+      "version": "1.0.0",
       "apiVersion": 1,
       "minAppVersion": "0.15.0",
       "inject": [
@@ -29,12 +29,12 @@
         "web",
         "android"
       ],
-      "zipUrl": "https://orahako-cdn.uwen.me/plugins/hss.shell.neobrutalism/1.3.1.zip",
-      "sha256": "a24072eceb27a6eeb8ea96ab49085c5befebda195bb289dbf78711432260bf71",
-      "size": 109566,
-      "publishedAt": "2026-12-06T19:38:34Z",
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/hss.shell.neobrutalism/1.0.0.zip",
+      "sha256": "e8c2f39d96246bae1d57c185ed194865c74238e9cb0f89e8de5d1d11cdee089c",
+      "size": 109561,
+      "publishedAt": "2026-12-07T16:53:19Z",
       "changelog": "首个正式版本：面向移动端与桌面端的多色高饱和新粗野主义独立壳层（Shell）。内置三套物理空间排布骨架（海报底键/画报顶栏/悬浮街机）、四套粗野流派风格（硬核直角/街头拼贴/波普圆角/紧凑档案）、四套多色波普撞色印版（含 8 色课表贴纸）、内置 SIL OFL 几何重黑/窄体字库，以及适配 native.haptics@1 与定制 ROM 直驱回退的全域机械触感震动引擎。",
-      "sourceRef": "9d9ab3435054fcf5046aa17eb00943b91f239f30"
+      "sourceRef": "f83345368502c6fd2e64394ca997f1fce77a1009"
     }
   ]
 }
